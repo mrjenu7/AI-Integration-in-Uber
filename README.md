@@ -368,7 +368,7 @@ Potential future enhancements:
 **Jenish K. Patel**  
 AI Developer | Full Stack Developer | MSc ICT Student  
 
-Email: jenishk.we3vision@gmail.com  
+Email: jenishpatel5639@gmail.com
 
 
 
